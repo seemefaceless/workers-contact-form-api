@@ -1,0 +1,15 @@
+GET /api/health
+{"status":"ok","db":"ok","version":"1.0.0"}
+POST /api/contact (valid)
+POST /api/contact (invalid)
+POST /api/contact (honeypot)
+POST /api/contact (rate limit: 3rd allowed, 4th blocked for the same IP)
+  -> 201
+  -> 201
+  -> 201
+  -> 429
+Wrong origin is rejected
+Unknown path
+Trigger the cron handler
+Contact form digest: 4 new submission(s) in the last 24 hours.
+Smoke test passed.

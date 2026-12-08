@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development. .dev.vars is git-ignored.
+# "development" lets the Worker skip Turnstile when no secret is set.
+ENVIRONMENT=development
+ALLOWED_ORIGIN=http://localhost:8787
+# Optional. Cloudflare publishes dummy Turnstile keys for testing:
+# https://developers.cloudflare.com/turnstile/troubleshooting/testing/
+# TURNSTILE_SECRET=1x0000000000000000000000000000000AA
+# DIGEST_WEBHOOK_URL=https://example.invalid/webhook
